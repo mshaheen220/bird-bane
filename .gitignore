@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.python-version
+
+# macOS
+.DS_Store
+
+# Data & Secrets
+*.data
+*.env
+.vscode/
+.idea/
+data/
